@@ -12,7 +12,7 @@ import org.apache.flink.types.Row;
 import org.apache.flink.util.CloseableIterator;
 
 /** Main class to demonstrate Flink Table API operations. */
-public class FlinkSqlMain {
+public class FlinkTableApiMain {
 
   /**
    * The main method to run the Flink Table API example.
@@ -29,7 +29,7 @@ public class FlinkSqlMain {
     env.useCatalog("examples");
     env.useDatabase("marketplace");
 
-    Arrays.stream(env.listTables()).forEach(FlinkSqlMain::log);
+    Arrays.stream(env.listTables()).forEach(FlinkTableApiMain::log);
 
     // Read Customer Stream and Print
     TableResult result =
